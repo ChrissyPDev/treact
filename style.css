@@ -196,6 +196,7 @@ header .row {
     font-size: 36px;
 } */
 .header__img {
+    width: 50%;
   max-width: 540px;
 }
 .row h2 {
@@ -253,11 +254,10 @@ QUALITY WORK ↓
   max-width: 1200px;
   margin: 0 auto;
 }
-/* .quality__img {
+#quality .quality__img {
     width: 50%;
-    overflow-clip-margin: content-box;
-    overflow: clip;
-} */
+
+}
 /* .quality__para {
     line-height: 1.5;
     margin-bottom: 24px;
