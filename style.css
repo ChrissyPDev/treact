@@ -72,10 +72,11 @@ nav {
   padding-bottom: 4px;
   height: 40px;
   width: 40px;
-  /* max-height: 25vh; */
+  max-height: 25vh;
 }
 .nav__logo--title {
   padding-right: 100px;
+  font-size: 24px;
 }
 
 .btn__menu {
@@ -125,8 +126,27 @@ nav {
   font-weight: 600;
   line-height: 1.5;
   margin: 8px 0;
-  padding-bottom: 4px;
+  padding: 8px;
   border-bottom: 2px solid transparent;
+  text-decoration: none;
+  position: relative;
+  text-underline-offset: 50px;
+}
+.modal__link:not(.modal__link--primary)::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: currentColor;
+  transform: translateX(-50%);
+  transition: width ease;
+}
+.modal__link:not(.modal__link--primary):hover::after {
+  width: 80%;
+}
+.modal__link:not(.modal__link--primary):hover {
   text-decoration: none;
 }
 
@@ -217,7 +237,9 @@ FEATURES ↓
   flex-direction: column;
   align-items: center;
 }
-
+.features {
+  width: calc(50%);
+}
 /* 
 
 QUALITY WORK ↓
@@ -226,10 +248,22 @@ QUALITY WORK ↓
 
 #quality .row {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
 }
-
+/* .quality__img {
+    width: 50%;
+    overflow-clip-margin: content-box;
+    overflow: clip;
+} */
+/* .quality__para {
+    line-height: 1.5;
+    margin-bottom: 24px;
+    padding: 0;
+    margin: 0;
+} */
 /* 
 
 STEPS ↓
