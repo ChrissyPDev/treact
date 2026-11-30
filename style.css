@@ -72,6 +72,10 @@ header {
   border-radius: 500px;
   border: none;
   cursor: pointer;
+  transition: all 300ms ease;
+}
+.btn:hover {
+    background: #450fb3;
 }
 /* 
 
@@ -87,6 +91,7 @@ nav {
 .nav__row {
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 
 .nav__logo {
@@ -180,6 +185,10 @@ nav {
   background: #6415ff;
   border-radius: 500px;
   border: none;
+  transition: background 300ms ease;
+}
+.modal__link--primary:hover {
+background: #450fb3;
 }
 .login {
   padding: 0 0 0 40px;
@@ -221,7 +230,6 @@ header .row {
 .header__description h1 {
   margin-right: 60px;
   font-weight: 700;
-  /* font-size: 36px;  MAKE THIS A RESPONSIVENESS AMOUNT*/
   padding: 25px 10px;
 }
 .header__description p {
@@ -240,7 +248,15 @@ header .row {
   max-width: 350px;
   padding: 25px 10px;
 }
-
+.header__email {
+        width: 100%;
+    max-width: 448px;
+    height: 68px;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
 .header__email--input {
   width: 100%;
   border-radius: 500px;
@@ -249,7 +265,7 @@ header .row {
   color: rgb(36, 62, 99);
   font-size: 16px;
   font-weight: 500;
-  /* position: absolute; Why does in make this area so large*/
+  position: absolute;
   top: 0;
   bottom: 0;
   z-index: 1;
@@ -267,6 +283,9 @@ header .row {
   font-weight: 700;
   font-size: 16px;
   transition: all 300ms ease;
+}
+.header__email--btn:hover {
+    background: #450fb3;
 }
 /* 
 
@@ -392,7 +411,11 @@ STEPS ↓
 }
 /* 
 
+
+
 VALUES ↓
+
+
 
 */
 
@@ -407,7 +430,7 @@ VALUES ↓
 .values__list {
   width: 100%;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   justify-content: space-evenly;
 }
 .value {
@@ -429,7 +452,7 @@ VALUES ↓
   align-items: flex-start;
 }
 .values__para {
-  padding-left: 50px;
+  padding: 0 0 15px 50px;
   align-items: flex-start;
 }
 
@@ -447,7 +470,16 @@ PRICING ↓
   max-width: 1200px;
   margin: 0 auto;
 }
-
+#pricing .section__title {
+    text-align: center;
+}
+#pricing .section__tag {
+    text-align: center;
+    padding-bottom: 20px;
+}
+#pricing .section__para {
+    text-align: center;
+}
 .plans {
   display: flex;
   flex-wrap: wrap;
@@ -464,7 +496,7 @@ PRICING ↓
   text-align: center;
 }
 .plan__highlighted {
-    background: linear-gradient(
+  background: linear-gradient(
     115deg,
     rgb(61, 46, 227) 0%,
     rgb(105, 149, 243) 100%
@@ -472,17 +504,18 @@ PRICING ↓
   color: white;
 }
 .plan__highlighted .plan__title {
-    color: white;
+  color: white;
 }
 .plan__highlighted .plan__price {
-color: white;
+  color: white;
 }
 .plan__highlighted .plan__feature {
-    color: white;
+  color: white;
 }
 /* .plan__highlighted .span {
     color: white;
 } */
+
 .plan__title {
   color: black;
   font-size: 22px;
@@ -497,13 +530,20 @@ color: white;
   color: #8190aeab;
   letter-spacing: 1px;
 }
+
+
 .plan__features {
   list-style: none;
   padding: 0;
   margin-bottom: 20px;
 }
+.plan__target {
+    font-weight: 700;
+    padding: 10px;
+}
 .plan__feature {
   margin: 8px 0;
+  padding: 10px;
   color: #555;
 }
 .plan__btn--one {
@@ -514,21 +554,25 @@ color: white;
   );
   color: white;
   border: none;
-  padding: 10px 40px;
   border-radius: 20px;
   cursor: pointer;
   transition: box-shadow 0.2s ease;
   font-weight: bold;
+  width: 50%;
+  height: 100%;
+  margin: 15px;
 }
 .plan__btn--two {
-background-color: white;
+  background-color: white;
   color: purple;
   border: none;
-  padding: 10px 40px;
   border-radius: 20px;
   cursor: pointer;
   transition: box-shadow 0.2s ease;
   font-weight: bold;
+    width: 50%;
+  height: 100%;
+  margin: 15px;
 }
 .plan__btn--three {
   background: linear-gradient(
@@ -538,11 +582,13 @@ background-color: white;
   );
   color: white;
   border: none;
-  padding: 10px 40px;
   border-radius: 20px;
   cursor: pointer;
   transition: box-shadow 0.2s ease;
   font-weight: bold;
+    width: 50%;
+  height: 100%;
+  margin: 15px;
 }
 .plan__btn--one:hover {
   box-shadow: #1a202c 300ms ease;
@@ -568,41 +614,41 @@ TESTIMONIALS ↓
 }
 
 .testimonials__image {
-    width: 50%;
+  width: 50%;
 }
 .testimonials__description {
-    width: 50%;
-    padding-left: 30px;
+  width: 50%;
+  padding-left: 30px;
 }
 .fa-star {
-    color: rgb(255, 179, 0);
-    padding-left: 5px;
+  color: rgb(255, 179, 0);
+  padding-left: 5px;
 }
 .testimonial__details {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }
 .testimonials__description h4 {
-    font-size: 18px;
-    padding: 20px;
+  font-size: 18px;
+  padding: 20px;
 }
 .testimonial__image {
-    width: 20%;
-    border-radius: 100px;
-    padding: 15px;
+  width: 20%;
+  border-radius: 100px;
+  padding: 15px;
 }
 .testimonial__name {
-    font-weight: bold;
+  font-weight: bold;
 }
 .testimonial__role {
-    color: rgba(0, 0, 0, 0.1);
+  color: rgba(0, 0, 0, 0.1);
 }
 .testimonial__button {
-    justify-content: flex-end;
-    border-radius: 100%;
-    border: none;
-    color: #6415ff;
+  justify-content: flex-end;
+  border-radius: 100%;
+  border: none;
+  color: #6415ff;
 }
 /* 
 
@@ -616,21 +662,21 @@ START / CALL TO ACTION ↓
   width: 100%;
 }
 #start .container {
-    background-color: rgb(100, 21, 255);
-    border-radius: 15px;
-    display: flex;
-    justify-content: center;
+  background-color: rgb(100, 21, 255);
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
 }
 .start__title {
-      text-align: left;
-      padding: 25px;
-    width: 50%;
-    color: white;
-    font-size: 32px;
-    font-weight: bold;
+  text-align: left;
+  padding: 25px;
+  width: 50%;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
 }
 .start__button {
-    background-color: rgb(235, 124, 124);
+  background-color: rgb(235, 124, 124);
   color: white;
   border: none;
   padding: 10px 40px;
@@ -641,7 +687,7 @@ START / CALL TO ACTION ↓
 }
 
 .start__button:hover {
-    box-shadow: #1a202c 300ms ease;
+  box-shadow: #1a202c 300ms ease;
 }
 /* 
 
@@ -657,46 +703,45 @@ footer {
   overflow: hidden;
 }
 .footer__links {
-    display: flex;
-    flex-wrap: wrap;
+  display: flex;
+  flex-wrap: wrap;
 }
 .footer__column {
-    display: flex;
-    flex-direction: column;
-    width: calc(100%/5);
-    align-content: center;
- text-align: left;
+  display: flex;
+  flex-direction: column;
+  width: calc(100% / 5);
+  align-content: center;
+  text-align: left;
 }
 .footer__column--title {
-    color: white;
-    padding-bottom: 10px;
-    font-weight: 600;
-    letter-spacing: 1px;
+  color: white;
+  padding-bottom: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
 }
 .footer__column--link {
-    color: white;
-    padding: 5px;
-    transition: text-decoration 300ms ease;
-      border-bottom: 2px solid transparent;
+  color: white;
+  padding: 5px;
+  transition: text-decoration 300ms ease;
+  border-bottom: 2px solid transparent;
   text-decoration: none;
   position: relative;
   text-underline-offset: 10px;
 }
 .footer__column--link:hover {
-text-decoration: 2px underline;
+  text-decoration: 2px underline;
 }
 .footer__info {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    text-align: center;
-    padding: 80px 300px 40px 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 80px 300px 40px 300px;
 }
-
-
-
-
-
+.footer__social--link {
+    background-color: white;
+border-radius: 20px;
+}
 /* 
 
 MOBILE RESPONSIVENESS ↓
