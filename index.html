@@ -23,20 +23,18 @@
             <img
               src="./assets/logo.2c489fc453a1783cbadacf914efa3df6.svg"
               alt=""
-              class="nav__logo"
+              class="nav__logo--img"
             />
-            <h1 class="nav__logo--title">Treact</h1>
+            <div class="nav__logo--title">Treact</div>
           </div>
-          <ul class="modal__links">
-            <li><a href="#" class="modal__link">About</a></li>
-            <li><a href="#" class="modal__link">Blog</a></li>
-            <li><a href="#" class="modal__link">Pricing</a></li>
-            <li><a href="#" class="modal__link">Contact Us</a></li>
-            <li><a href="#" class="modal__link login">Login</a></li>
-            <li>
-              <a href="#" class="modal__link modal__link--primary">Sign Up</a>
-            </li>
-          </ul>
+          <div class="nav__links">
+            <a href="#" class="nav__link">About</a>
+            <a href="#" class="nav__link">Blog</a>
+            <a href="#" class="nav__link">Pricing</a>
+            <a href="#" class="nav__link">Contact Us</a>
+            <a href="#" class="nav__link login">Login</a>
+            <a href="#" class="nav__link nav__link--primary">Sign Up</a>
+          </div>
           <button class="btn__menu" onclick="openMenu()">
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -92,7 +90,7 @@
                 Beautiful React <br />
                 Templates <span class="purple">for you.</span>
               </h1>
-              <p>
+              <p class="header__description--para">
                 Our templates are easy to setup, understand and custoimize.
                 Fully modular components with a variety of pages and components.
               </p>
@@ -104,15 +102,14 @@
                 />
                 <button class="header__email--btn">Get Started</button>
               </div>
-              <h2 class="header__customers">
-                OUR TRUSTED CUSTOMERS
-                <img
-                  src="./assets/customers-logo-strip.680ac7c2e8ae28161d2c.png"
-                  alt="customer's logos"
-                  class="header__customers--logo"
-                />
-              </h2>
+              <p class="header__customers">OUR TRUSTED CUSTOMERS</p>
+              <img
+                src="./assets/customers-logo-strip.680ac7c2e8ae28161d2c.png"
+                alt="customer's logos"
+                class="header__customers--logo"
+              />
             </div>
+
             <img
               src="./assets/design-illustration-2.6da6a00b20c07c4a9b65d1870679e1b8.svg"
               alt="Girl at computer"
@@ -125,7 +122,7 @@
     <main>
       <section id="features">
         <div class="container">
-          <div class="row">
+          <div class="row__narrow">
             <h4 class="section__tag">FEATURES</h4>
             <h2 class="section__title">
               We Have Amazing <span class="purple">Service.</span>
@@ -135,9 +132,9 @@
               eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </div>
 
-            <div class="services">
-              <div class="service">
-                <div class="service__description">
+            <div class="features">
+              <div class="feature">
+                <div class="feature__row">
                   <figure class="feature__img--wrapper">
                     <img
                       src="./assets/shield-icon.daefe14b320b14fbd9cbd18908ac93ec.svg"
@@ -146,8 +143,8 @@
                     />
                   </figure>
                   <div class="feature__text">
-                    <h2>Secure</h2>
-                    <p>
+                    <h2 class="feature__title">Secure</h2>
+                    <p class="feature__para">
                       Lorem ipsum donor amet siti ceali ut enim ad minim veniam,
                       quis nostrud.
                     </p>
@@ -155,8 +152,8 @@
                 </div>
               </div>
 
-              <div class="service">
-                <div class="service__description">
+              <div class="feature">
+                <div class="feature__row">
                   <figure class="feature__img--wrapper">
                     <img
                       src="./assets/support-icon.f9253ffa8cb6ffde5bbaa05eb5136375.svg"
@@ -165,8 +162,8 @@
                     />
                   </figure>
                   <div class="feature__text">
-                    <h2>24/7 support</h2>
-                    <p>
+                    <h2 class="feature__title">24/7 support</h2>
+                    <p class="feature__para">
                       Lorem ipsum donor amet siti ceali ut enim ad minim veniam,
                       quis nostrud.
                     </p>
@@ -174,8 +171,8 @@
                 </div>
               </div>
 
-              <div class="service">
-                <div class="service__description">
+              <div class="feature">
+                <div class="feature__row">
                   <figure class="feature__img--wrapper">
                     <img
                       src="./assets/customize-icon.367468c90fd796009b97fbfba67b2c6a.svg"
@@ -184,8 +181,8 @@
                     />
                   </figure>
                   <div class="feature__text">
-                    <h2>Customizable</h2>
-                    <p>
+                    <h2 class="feature__title">Customizable</h2>
+                    <p class="feature__para">
                       Lorem ipsum donor amet siti ceali ut enim ad minim veniam,
                       quis nostrud.
                     </p>
@@ -193,8 +190,8 @@
                 </div>
               </div>
 
-              <div class="service">
-                <div class="service__description">
+              <div class="feature">
+                <div class="feature__row">
                   <figure class="feature__img--wrapper">
                     <img
                       src="./assets/reliable-icon.1367510a8f0a1bec76dc425d25f92f43.svg"
@@ -203,8 +200,8 @@
                     />
                   </figure>
                   <div class="feature__text">
-                    <h2>Reliable</h2>
-                    <p>
+                    <h2 class="feature__title">Reliable</h2>
+                    <p class="feature__para">
                       Lorem ipsum donor amet siti ceali ut enim ad minim veniam,
                       quis nostrud.
                     </p>
@@ -212,8 +209,8 @@
                 </div>
               </div>
 
-              <div class="service">
-                <div class="service__description">
+              <div class="feature">
+                <div class="feature__row">
                   <figure class="feature__img--wrapper">
                     <img
                       src="./assets/fast-icon.dbb971a73d4805d2fc3bcdacdb55beba.svg"
@@ -222,8 +219,8 @@
                     />
                   </figure>
                   <div class="feature__text">
-                    <h2>Fast</h2>
-                    <p>
+                    <h2 class="feature__title">Fast</h2>
+                    <p class="feature__para">
                       Lorem ipsum donor amet siti ceali ut enim ad minim veniam,
                       quis nostrud.
                     </p>
@@ -231,8 +228,8 @@
                 </div>
               </div>
 
-              <div class="service">
-                <div class="service__description">
+              <div class="feature">
+                <div class="feature__row">
                   <figure class="feature__img--wrapper">
                     <img
                       src="./assets/simple-icon.673b7e1750b2a4ef32907fc164828d00.svg"
@@ -241,8 +238,8 @@
                     />
                   </figure>
                   <div class="feature__text">
-                    <h2>Easy</h2>
-                    <p>
+                    <h2 class="feature__title">Easy</h2>
+                    <p class="feature__para">
                       Lorem ipsum donor amet siti ceali ut enim ad minim veniam,
                       quis nostrud.
                     </p>
@@ -333,7 +330,7 @@
             <div class="values__description">
               <h4 class="section__tag">VALUES</h4>
               <h1 class="section__title">
-                We Always Abide by Our <span>Principles.</span>
+                We Always Abide by Our <span class="purple">Principles.</span>
               </h1>
               <p class="section__para">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
@@ -341,43 +338,45 @@
                 enim ad minim veniam, quis nostrud exercitation ullamco laboris
                 nisi ut aliquip ex ea commodo consequat.
               </p>
+
               <div class="values__list">
                 <div class="value">
-                  <img
-                    src="./assets/dollar-sign.svg"
-                    alt="dollar sign"
-                    class="values__img--one"
-                  />
-                  <div class="values__title">
-                    <h4>Affordable</h4>
+                  <div class="value__title">
+                    <figure class="value__img--wrapper">
+                      <img
+                        src="./assets/dollar-sign.svg"
+                        alt="dollar sign"
+                        class="values__img--one"
+                      />
+                    </figure>
+                    <div class="value__name">Affordable</div>
                   </div>
-                  <div class="values__para">
-                    <p>
-                      We promise to offer you the best rate we can - at par with
-                      the industry standard.
-                    </p>
+                  <div class="value__para">
+                    We promise to offer you the best rate we can - at par with
+                    the industry standard.
                   </div>
                 </div>
 
                 <div class="value">
-                  <img
-                    src="./assets/briefcase.svg"
-                    alt="briefcase"
-                    class="values__img--two"
-                  />
-                  <div class="values__title">
-                    <h4>Professionalism</h4>
+                  <div class="value__title">
+                    <figure class="value__img--wrapper">
+                      <img
+                        src="./assets/briefcase.svg"
+                        alt="briefcase"
+                        class="values__img--two"
+                      />
+                    </figure>
+                    <div class="value__name">Professionalism</div>
                   </div>
-                  <div class="values__para">
-                    <p>
-                      We assure you that our templates are designed and created
-                      by professional designers.
-                    </p>
+                  <div class="value__para">
+                    We assure you that our templates are designed and created by
+                    professional designers.
                   </div>
                 </div>
               </div>
               <button class="btn">Learn More</button>
             </div>
+
             <img
               src="./assets/prototype-illustration.21bc4b3f612a2f257c3d361067582485.svg"
               alt=""
@@ -405,7 +404,7 @@
                   <h2 class="plan__title">PERSONAL</h2>
                   <p class="plan__price">$17.99<br /><span>Monthly</span></p>
                 </div>
-                <hr>
+                <hr />
                 <div class="plan__middle">
                   <div class="plan__features">
                     <div class="plan__target">For Individuals</div>
@@ -415,7 +414,7 @@
                     <p class="plan__feature">Basic Assistance</p>
                   </div>
                 </div>
-                <hr>
+                <hr />
                 <div class="plan__bottom">
                   <button class="plan__btn--one">Buy Now</button>
                 </div>
@@ -428,7 +427,7 @@
                   <h2 class="plan__title">BUSINESS</h2>
                   <p class="plan__price">$37.99<br /><span>Monthly</span></p>
                 </div>
-                <hr>
+                <hr />
                 <div class="plan__middle">
                   <div class="plan__features">
                     <div class="plan__target">For Small Businesses</div>
@@ -438,7 +437,7 @@
                     <p class="plan__feature">Priority Assistance</p>
                   </div>
                 </div>
-                <hr>
+                <hr />
                 <div class="plan__bottom">
                   <button class="plan__btn--two">Buy Now</button>
                 </div>
@@ -451,7 +450,7 @@
                   <h2 class="plan__title">ENTERPRISE</h2>
                   <p class="plan__price">$57.00<br /><span>Monthly</span></p>
                 </div>
-                <hr>
+                <hr />
                 <div class="plan__middle">
                   <div class="plan__features">
                     <div class="plan__target">For Large Companies</div>
@@ -461,7 +460,7 @@
                     <p class="plan__feature">Personal Assistance</p>
                   </div>
                 </div>
-                <hr>
+                <hr />
                 <div class="plan__bottom">
                   <button class="plan__btn--three">Buy Now</button>
                 </div>
