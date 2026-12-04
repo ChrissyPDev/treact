@@ -1023,6 +1023,12 @@ MOBILE RESPONSIVENESS ↓
   #pricing .row {
     margin-top: 40px;
   }
+  .nav__links {
+    display: none;
+  }
+  .btn__menu {
+    display: block;
+  }
 }
 
 @media (max-width: 640px) {
