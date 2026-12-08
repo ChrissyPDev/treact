@@ -418,28 +418,29 @@ QUALITY WORK ↓
   padding-left: 15px;
 }
 .quality__description {
-max-width: 576px;
-margin-right: 64px;
+  max-width: 576px;
+  margin-right: 64px;
 }
 .quality__img--wrapper {
-display: flex;
-position: relative;
-border: 1px solid rgb(229, 231, 235);
-border-radius: 4px;
-margin: 0 56px;
-z-index: 2;
+  display: flex;
+  position: relative;
+  border: 1px solid rgb(229, 231, 235);
+  border-radius: 4px;
+  margin: 0 56px;
+  z-index: 2;
 }
 .quality__description .quality__img--wrapper {
   width: 50%;
 }
 .quality__img {
- z-index: 1;
+  z-index: 1;
 }
 .quality__grid {
   position: absolute;
   bottom: 0px;
   right: 0;
-transform: translateX(50%) translateY(50%) scaleX(1) scaleY(1);  width: 10rem;
+  transform: translateX(50%) translateY(50%) scaleX(1) scaleY(1);
+  width: 10rem;
   height: 5rem;
   opacity: 0.8;
   z-index: 0;
@@ -494,7 +495,7 @@ STEPS ↓
   width: 50%;
   display: flex;
 }
-.steps__grid  {
+.steps__grid {
   position: absolute;
   bottom: -100px;
   left: 50%;
@@ -507,8 +508,8 @@ STEPS ↓
   fill: currentColor;
 }
 .steps__img--wrapper {
-display: flex;
-position: relative;
+  display: flex;
+  position: relative;
 }
 .steps__img {
   z-index: 2;
@@ -928,12 +929,12 @@ START / CALL TO ACTION ↓
   justify-content: flex-end;
 }
 .start__button {
- padding: 20px 40px;
-   border-radius: 500px;
+  padding: 20px 40px;
+  border-radius: 500px;
   font-weight: 700;
   font-size: 16px;
-    line-height: 1.5; 
-     letter-spacing: 0.025;
+  line-height: 1.5;
+  letter-spacing: 0.025;
   background-color: #f56565;
   color: white;
   margin: 1px;
@@ -1015,16 +1016,17 @@ footer {
   text-decoration: 2px underline;
 }
 .footer__divider {
-  margin-top: 3.5rem;
-  border: 0.5px solid rgba(218, 213, 213, 0.265);
+  width: 100%;
+  height: 2px;
+  margin: 64px 0;
+  background: rgb(116, 44, 255);
 }
 
-.footer__info {
+.footer__bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
   text-align: center;
-  padding: 80px 300px 40px 300px;
 }
 .footer__logo {
   display: flex;
@@ -1051,22 +1053,29 @@ footer {
 }
 .footer__socials {
   display: flex;
-  flex-direction: row;
+  align-items: center;
+  margin-left: -16px;
 }
 .footer__social--link {
+  margin-left: 16px;
+  padding: 8px;
+  background: #f7fafc;
   display: flex;
-  align-items: center;
-  margin: 7px;
-  background-color: rgb(241, 241, 241);
-  border-radius: 20px;
-  padding: 5px;
+  justify-content: center;
+  border-radius: 50%;
+  z-index: 2;
+  cursor: pointer;
   transition: all 300ms ease;
 }
+.footer__social--link svg {
+  height: 16px;
+  width: 16px;
+}
 .footer__social--link:hover {
- background-color: rgba(203, 213, 224); 
+  background-color: rgba(203, 213, 224);
 }
 .footer__blob--1 {
-    position: absolute;
+  position: absolute;
   left: 0px;
   bottom: 0px;
   transform: translate(-2rem, -25rem);
@@ -1097,10 +1106,10 @@ MOBILE RESPONSIVENESS ↓
     align-items: center;
   }
   .feature {
-    width: calc(100%/2);
+    width: calc(100% / 2);
   }
   .step {
-   width: 100%;
+    width: 100%;
   }
   footer {
     padding: 80px 32px;
@@ -1133,26 +1142,26 @@ MOBILE RESPONSIVENESS ↓
     width: 100%;
     padding-top: 50px;
   }
-.steps__img--wrapper {
-  width: 50%;
-}
-.quality__img--wrapper {
-width: 50%;
-}
-.values__list {
-  flex-direction: column;
-}
-.plans {
-  flex-direction: column;
-  align-items: center;
-}
-.start__row {
-  display: flex;
-  flex-direction: column;
-}
-.start__buttons {
-  padding-top: 15px;
-}
+  .steps__img--wrapper {
+    width: 50%;
+  }
+  .quality__img--wrapper {
+    width: 50%;
+  }
+  .values__list {
+    flex-direction: column;
+  }
+  .plans {
+    flex-direction: column;
+    align-items: center;
+  }
+  .start__row {
+    display: flex;
+    flex-direction: column;
+  }
+  .start__buttons {
+    padding-top: 15px;
+  }
 }
 
 @media (max-width: 640px) {
@@ -1175,15 +1184,28 @@ width: 50%;
   .value__img--wrapper {
     width: 100%;
   }
-  .section__title, .section__tag {
+  .features {
+    width: 100%;
+    flex-direction: column;
+    text-align: center;
+  }
+  .section__title,
+  .section__tag {
     text-align: center;
     padding-top: 20px;
   }
- .footer__columns {
-  text-align: center;
- }
-.start__container {
-  padding: 80px 0;
-  text-align: center;
-}
+  .footer__columns {
+    text-align: center;
+  }
+  .start__container {
+    padding: 80px 0;
+    text-align: center;
+  }
+  .footer__bottom {
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer__socials {
+    padding-top: 20px;
+  }
 }
